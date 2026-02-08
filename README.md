@@ -1,2 +1,12 @@
-# Student-Management-System-SQL
-A beginner-friendly SQL project that demonstrates table creation and basic data operations.
+# Student Management System using SQL
+
+## Description
+This is a beginner-level SQL project.
+
+## Operations Performed
+- Create table
+- Insert data
+- Select, Update, Delete
+
+## Tools
+- SQL
